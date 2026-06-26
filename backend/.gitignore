@@ -1,0 +1,6 @@
+node_modules
+<<<<<<< HEAD
+=======
+dist
+>>>>>>> 2d8ec066705af192eb714f6cab77dc1442f5d97c
+.env
